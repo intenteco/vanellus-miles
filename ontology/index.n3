@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/vanellus-miles> a eco:WaterbirdSpecimen ;
+    dct:title "Masked Lapwing" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/vanellus-miles#taxon> .

@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/vanellus-miles> a eco:WaterbirdSpecimen ;
+    dct:title "Masked Lapwing" ;
+    dwc:scientificName "Vanellus miles" ;
+    dwc:vernacularName "Masked lapwing" ;
+    dwc:order "Charadriiformes" ;
+    dwc:family "Charadriidae" ;
+    eco:bodyPlan "lapwing" ;
+    eco:bodyLengthM "0.35"^^xsd:decimal ;
+    eco:spanM "0.8"^^xsd:decimal ;
+    eco:adultMassKg "0.36"^^xsd:decimal ;
+    eco:groundContact "toe_or_web_y_0" ;
+    eco:buoyancySpecificGravity "0.62"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/vanellus-miles#socket_foot_plant> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/vanellus-miles#socket_bill_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/vanellus-miles#socket_jetty_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/vanellus-miles#socket_gaze> .
